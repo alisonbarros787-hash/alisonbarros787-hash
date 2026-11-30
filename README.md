@@ -39,5 +39,5 @@ Passionnée par le monde de l'informatique, le fonctionnement du coté invisible
 *(Ajoute ou retire les badges selon ce que tu utilises vraiment.)*
 
 ## 📫 Contact
-[![LinkedIn](https://www.linkedin.com/in/alison-barros-aab121393/)]([ton lien])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/alison-barros-aab121393/])
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[alisonbarros787@gmail.com])
