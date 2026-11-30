@@ -1,17 +1,18 @@
-## Bonjour , je m'appelle Alison Barros 
+# Bonjour, je suis Alison Barros 👋
 
-Actuelement en formation a Ada Tech School - Nantes, pour decrocher mon diplome de Concepteur Développeur d'applications (RNCP niveau 6 - Bac +3 ).
-<!--
-**alisonbarros787-hash/alisonbarros787-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en **Concepteur Développeur d'Applications** (RNCP niveau 6, Bac +3) à **Ada Tech School, Nantes**.
 
-Here are some ideas to get you started:
+### 🔭 En ce moment
+- Je me forme au développement d'applications à Ada Tech School
+- Je travaille sur [nom de ton projet actuel]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 J'apprends
+- [Langage / framework 1]
+- [Langage / framework 2]
+
+### 💬 Parlons-en
+Je suis ouverte aux échanges, aux collaborations et aux opportunités de stage ou d'alternance.
+
+### 📫 Me contacter
+- LinkedIn : [lien]
+- Email : [adresse]
