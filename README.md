@@ -43,8 +43,8 @@ Passionnée par le monde de l'informatique, le fonctionnement du coté invisible
 
 ### 📈 Contributions
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/39d353/alisonbarros787-hash">
-  <img alt="Calendrier des contributions GitHub" src="https://ghchart.rshah.org/70a5fd/alisonbarros787-hash">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisonbarros787-hash/alisonbarros787-hash/output/github-snake-dark.svg">
+  <img alt="Calendrier des contributions" src="https://raw.githubusercontent.com/alisonbarros787-hash/alisonbarros787-hash/output/github-snake.svg">
 </picture>
 
 ## 🗂️ Résumé du profil
