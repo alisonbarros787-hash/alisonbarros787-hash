@@ -41,11 +41,6 @@ Passionnée par le monde de l'informatique, le fonctionnement du coté invisible
 </td>
 </tr></table>
 
-### 📈 Contributions
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisonbarros787-hash/alisonbarros787-hash/output/github-snake-dark.svg">
-  <img alt="Calendrier des contributions" src="https://raw.githubusercontent.com/alisonbarros787-hash/alisonbarros787-hash/output/github-snake.svg">
-</picture>
 
 ## 🗂️ Résumé du profil
 <p><img width="100%" alt="Activité du profil GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alisonbarros787-hash&theme=tokyonight" /></p>
