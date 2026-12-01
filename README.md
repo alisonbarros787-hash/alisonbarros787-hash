@@ -1,6 +1,5 @@
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Alison%20-%20Barros&fontSize=42&fontAlignY=35" />
 
-<h1 align="center">Alison Barros</h1>
 <h3 align="center">Concepteur Développeur d'Applications en formation 💻</h3>
 
 <p align="center">
