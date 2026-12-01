@@ -42,7 +42,10 @@ Passionnée par le monde de l'informatique, le fonctionnement du coté invisible
 </tr></table>
 
 ### 📈 Contributions
-![Calendrier des contributions GitHub](https://ghchart.rshah.org/70a5fd/alisonbarros787-hash)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/39d353/alisonbarros787-hash">
+  <img alt="Calendrier des contributions GitHub" src="https://ghchart.rshah.org/70a5fd/alisonbarros787-hash">
+</picture>
 
 ## 🗂️ Résumé du profil
 <p><img width="100%" alt="Activité du profil GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alisonbarros787-hash&theme=tokyonight" /></p>
