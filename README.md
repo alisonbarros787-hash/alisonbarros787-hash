@@ -9,7 +9,7 @@
 
 ---
 
-Passionnée par le monde de l'informatique, le fonctionnement du coté invisible d'un outil, je construis mes compétences à travers des projets personnelles et professionnel.
+Passionnée par le monde de l'informatique, le fonctionnement du coté invisible d'un outil, je construis mes compétences à travers des projets personnels et professionnels.
 
 ## 🧰 Compétences
 <table><tr>
